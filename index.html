@@ -1,175 +1,54 @@
 <!doctype html>
 <html class="no-js" lang="en">
   <head>
-    
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CHAR CNT - Character Count</title>
     	<meta name="description" content="Quick and easy way to count how many characters in text.">
 		<meta name="keywords" content="text count,character count,twitter count, will it fit,how many Character, free tool, jQuery, Foundation CSS, JoeApple, text transformation">
 		<meta name="robots" content="index, follow">
 		<meta name="author" content="Joe Apple">
-		<meta name="copyright" content="JoeApple">  
-    
+		<meta name="copyright" content="JoeApple">
+
     <link rel="stylesheet" href="css/foundation.css" />
     <script src="js/vendor/modernizr.js"></script>
     <script src="js/vendor/jquery.js"></script>
   	<script src="js/foundation/foundation.js"></script>
   	<script src="js/jquery.url.js"></script>
-    
+
     <script>
 		 $(document).ready(function (){
 		 	$(document).foundation();
-				
+
 			var url = $.url();
 			theAnch = url.attr('anchor');
 			var thelipsum = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus faucibus ultricies nisl a fermentum. Etiam vestibulum posuere nisi et bibendum. Morbi ultricies risus condimentum massa venenatis interdum. Quisque nec ultrices sem, at egestas turpis. Nulla nec condimentum odio, in ornare erat. Maecenas ac condimentum justo. Nulla facilisi. Donec iaculis vehicula lectus, in commodo tellus porta nec. Cras iaculis, felis in congue feugiat, dolor mi placerat neque, eget imperdiet orci massa et quam. Etiam ante leo, scelerisque in luctus eget, volutpat sit amet diam. Sed ipsum nibh, mollis ';
-			
+
 			if (theAnch > 0) {
 				var loremblob = thelipsum.substr(0,theAnch);
 				$("#thebox").text(loremblob);
 				$("#counter").text($("#thebox").val().length)
 			}
-			
+
 			$("#thebox").keyup(function() {
 					$("#counter").text($(this).val().length);
 				});
-			
+
 			$("#thebox").bind('paste', function() {
 					$("#counter").text($(this).val().length);
-				}); 
-			
-			
+				});
+
+
 			 $('.toggle-nav').click(function() {
 		       	$('#site-wrapper').toggleClass('show-nav');
     		});
-			
-			
+
+
 		 });
-		 
+
 
 	</script>
-    <style>
-		* {
-			margin: 0;
-			}
-    	html, 
-    	body {
-   			background-color: #232D33;
-    		color: #fff;
-    		font-family: Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;
-    		font-size: 16px;
-    		line-height: 24px; 
-			}
-			
-		.wrapper {
-			min-height: 100%;
-			height: auto !important;
-			height: 100%;
-			margin: 0 auto -3em;
-			}
-		
-		.footer, .push {
-			height: 3em;
-			}
-		
-		.footer{
-			color: #999999;
-			text-align:center;
-			--border-top:1px solid black;
-			padding-top:0.7em;
-			background-color:#17384D;
-			-webkit-box-shadow: 0px -5px 10px 0px rgba(0, 0, 0, 0.75);
-			-moz-box-shadow:    0px -5px 10px 0px rgba(0, 0, 0, 0.75);
-			box-shadow:         0px -5px 10px 0px rgba(0, 0, 0, 0.75);
-			}
-			
-		.top{padding-top:20px;}
-    	
-    	.panel {
-			   padding: .8rem;
-			}
-		
-		div.top div span{font-weight:bold;}
-		
-		.form-col{
-			padding-right: 0;
-			}
-		
-		.chr-textarea{
-			margin:0px;
-			height:255px;
-			}
-		
-		.cnt-dsp{
-			font-size:11.25rem;
-			}
-		
-		.title-bar{
-			background-color:#232D33;
-			color:white;
-			font-size:1.7em;
-			}
-			
-		#site-wrapper {
-  			position: relative;
-  			overflow: hidden;
-  			width: 100%;
-  			}
-		#site-canvas {
-  			width: 100%;
-  			height: 100%;
-  			position: relative;
-  		  	-webkit-transform: translateX(0);
-  			transform: translateX(0);
-  
-  			-webkit-transform: translate3d(0, 0, 0);
-  			transform: translate3d(0, 0, 0);
-  
-  			-webkit-transition: 300ms ease all;
-  			transition: 300ms ease all;
- 
- 			-webkit-backface-visibility: hidden;
-  			backface-visibility: hidden;
-			}
-		
-		.show-nav #site-canvas {
-  			-webkit-transform: translateX(300px);
-  			transform: translateX(300px);
-  			
-  			-webkit-transform: translate3d(300px, 0, 0);
-  			transform: translate3d(300px, 0, 0);
-			}
-
-		#site-menu {
-  			width: 300px;
-  			height: 100%;
-  			position: absolute;
-  			top: 0;
-  			left: -300px;
-  			--background: #428bca;
-  			background:#17384D;
-  			padding: 15px;
-  			-webkit-box-shadow: 5px 0px 10px 0px rgba(0, 0, 0, 0.75);
-			-moz-box-shadow:    5px 0px 10px 0px rgba(0, 0, 0, 0.75);
-			box-shadow:         5px 0px 10px 0px rgba(0, 0, 0, 0.75);
-  			}
-		
-		#site-menu h3{color:white;}
-		hr{
-			margin: 0.5rem 0;
-			}
-		.toggle-nav{
-			cursor:pointer;
-		}
-		@media (max-width: 450px) {
-			.cnt-dsp{
-				font-size: 6.25rem;
-			}
-			.title-bar{
-				font-size: 1em;
-			}
-		}
-	</style>
+    <link rel="stylesheet" href="css/site.css" />
 </head>
   	<body>
   		<script>
@@ -184,13 +63,13 @@
 </script>
   	<div  id="site-wrapper" class="wrapper">
   	<div id="site-canvas">
-    
+
      <div id="site-menu">
        <a href="#" class="toggle-nav " style="color: pink; font-size: 20px;"><i class="fa fa-times"></i></a>
        <h3>About<a class="toggle-nav close right">&times;</a></h3>
        <hr>
        <p>Quick and easy way to count characters in text. Many of today's most popular services place limits on the amount of text that can be added. Use this feel tool to quickly count how many characters you can use. </p>
-      
+
        <h3>Other tools</h3>
        <hr>
        <ul>
