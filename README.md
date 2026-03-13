@@ -4,7 +4,7 @@ Char-Cnt is a small static web tool for counting characters in pasted or typed t
 
 ## Live Site
 
-- https://charcnt.com/
+- https://tools.allcapsjoe.com/char-cnt/
 
 ## What It Does
 
